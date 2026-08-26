@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CHARUSAT Student Events</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            padding: 0;
+            margin-bottom: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px;
+        }
+
+        nav a:hover {
+            background-color: #ffcc00;
+            color: black;
+        }
+
+        section {
+            padding: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #003366;
+        }
+
+        .events {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            width: 250px;
+            height: 250px;
+            padding: 20px;
+            margin: 5px;
+            background-color: white;
+            border: 1px solid #999;
+            border-radius: 8px;
+        }
+
+        .card:hover {
+            background-color: #e6f2ff;
+        }
+
+        .card h3 {
+            color: #003366;
+        }
+
+        .card button {
+            padding: 10px;
+            background-color: #003366;
+            color: white;
+            border: none;
+        }
+
+        .card button:hover {
+            background-color: #ffcc00;
+            color: black;
+        }
+
+        .form {
+            width: 500px;
+            margin: auto;
+            padding: 20px;
+            background-color: white;
+            border: 1px solid #999;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .form input,
+        .form select {
+            padding: 8px;
+            border: 1px solid #999;
+        }
+
+        .gender {
+            display: flex;
+            gap: 15px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .buttons button {
+            padding: 10px 20px;
+            border: none;
+        }
+
+        .register {
+            background-color: #003366;
+            color: white;
+        }
+
+        .reset {
+            background-color: #ccc;
+        }
+
+        .faq {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .faq-item {
+            width: 400px;
+            padding: 15px;
+            margin: 5px;
+            background-color: white;
+            border: 1px solid #999;
+        }
+
+        .faq-item h3 {
+            background-color: #d9eaf7;
+            padding: 10px;
+            color: #003366;
+        }
+
+        .contact {
+            text-align: center;
+            background-color: #003366;
+            color: white;
+        }
+
+        footer {
+            background-color: #001f3f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>CHARUSAT</h1>
+        <p>Student Event & Help Desk</p>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#registration">Registration</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Student Event & Help Desk</h2>
+
+        <p style="text-align: center;">
+            Welcome to CHARUSAT Student Events.
+            Explore upcoming events and register today.
+        </p>
+    </section>
+
+    <section id="events">
+        <h2>Upcoming Events</h2>
+
+        <div class="events">
+
+            <div class="card">
+                <h3>Technical Seminar</h3>
+                <p><b>Date:</b> 05 September 2026</p>
+                <p><b>Venue:</b> Seminar Hall</p>
+                <p>
+                    Learn about new technologies from industry experts.
+                </p>
+                <button>Register Now</button>
+            </div>
+
+            <div class="card">
+                <h3>Hackathon</h3>
+                <p><b>Date:</b> 12 September 2026</p>
+                <p><b>Venue:</b> Computer Lab</p>
+                <p>
+                    Participate in a coding competition and solve
+                    real-world problems.
+                </p>
+                <button>Register Now</button>
+            </div>
+
+            <div class="card">
+                <h3>Web Development Workshop</h3>
+                <p><b>Date:</b> 20 September 2026</p>
+                <p><b>Venue:</b> IT Lab</p>
+                <p>
+                    Learn HTML, CSS and JavaScript through practical
+                    activities.
+                </p>
+                <button>Register Now</button>
+            </div>
+
+            <div class="card">
+                <h3>Project Exhibition</h3>
+                <p><b>Date:</b> 28 September 2026</p>
+                <p><b>Venue:</b> University Auditorium</p>
+                <p>
+                    Display and demonstrate innovative student projects.
+                </p>
+                <button>Register Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="registration">
+        <h2>Event Registration</h2>
+
+        <form class="form">
+
+            <label>Student Name</label>
+            <input type="text" placeholder="Enter Student Name" required>
+
+            <label>Student ID</label>
+            <input type="text" placeholder="Enter Student ID" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter Email" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" placeholder="Enter Mobile Number" required>
+
+            <label>Select Event</label>
+
+            <select required>
+                <option value="">Select Event</option>
+                <option>Technical Seminar</option>
+                <option>Hackathon</option>
+                <option>Web Development Workshop</option>
+                <option>Project Exhibition</option>
+            </select>
+
+            <label>Gender</label>
+
+            <div class="gender">
+                <label>
+                    <input type="radio" name="gender">
+                    Male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender">
+                    Female
+                </label>
+
+                <label>
+                    <input type="radio" name="gender">
+                    Other
+                </label>
+            </div>
+
+            <div class="buttons">
+                <button type="submit" class="register">
+                    Register
+                </button>
+
+                <button type="reset" class="reset">
+                    Reset
+                </button>
+            </div>
+
+        </form>
+    </section>
+
+    <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq">
+
+            <div class="faq-item">
+                <h3>How can I register for an event?</h3>
+                <p>
+                    Fill the registration form and click the Register button.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Is event registration free?</h3>
+                <p>
+                    Yes, most college events are free for CHARUSAT students.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Where will the event be conducted?</h3>
+                <p>
+                    The venue is mentioned in the details of each event.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Can I participate in more than one event?</h3>
+                <p>
+                    Yes, students can participate in multiple events.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 style="color: white;">Contact</h2>
+        <p>CHARUSAT Student Event Help Desk</p>
+        <p>Email: events@charusat.ac.in</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Student Events</p>
+        <p>CHARUSAT, Anand</p>
+    </footer>
+
+</body>
+</html>
